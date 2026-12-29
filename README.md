@@ -1,5 +1,9 @@
 # C64U Server Switcher
 
+## This project is depreceated
+
+See https://github.com/jusii/prkl_ultimate which resolves this problem and brings tons of more features
+
 Access **both** Assembly64 and Commoserve from your C64 Ultimate or Ultimate64!
 
 ## What is this?
